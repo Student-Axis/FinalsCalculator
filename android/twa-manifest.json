@@ -20,22 +20,9 @@
     "path": "C:\\Users\\user\\Desktop\\code\\FinalsCalculator\\android\\android.keystore",
     "alias": "android"
   },
-  "appVersionName": "1",
-  "appVersionCode": 1,
-  "shortcuts": [
-    {
-      "name": "중간고사 있는 과목",
-      "shortName": "중간 있는 과목",
-      "url": "https://finalscalcu.web.app/?lang=ko-KR&midterm=true",
-      "chosenIconUrl": "https://finalscalcu.web.app/images/96x96.png"
-    },
-    {
-      "name": "중간 없는 과목",
-      "shortName": "중간고사 없는 과목",
-      "url": "https://finalscalcu.web.app/?lang=ko-KR&midterm=false",
-      "chosenIconUrl": "https://finalscalcu.web.app/images/96x96.png"
-    }
-  ],
+  "appVersionName": "11",
+  "appVersionCode": 11,
+  "shortcuts": [],
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://finalscalcu.web.app/manifest/manifest-ko-KR.json",
   "fallbackType": "customtabs",
@@ -47,10 +34,16 @@
   "isChromeOSOnly": false,
   "isMetaQuest": false,
   "fullScopeUrl": "https://finalscalcu.web.app/",
-  "minSdkVersion": 19,
+  "minSdkVersion": 21,
   "orientation": "portrait",
   "fingerprints": [],
   "additionalTrustedOrigins": [],
   "retainedBundles": [],
-  "appVersion": "1"
+  "protocolHandlers": [],
+  "fileHandlers": [],
+  "launchHandlerClientMode": "auto",
+  "displayOverride": [
+    "window-controls-overlay"
+  ],
+  "appVersion": "11"
 }
