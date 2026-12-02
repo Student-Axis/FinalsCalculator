@@ -69,7 +69,7 @@
       projects,
       mid_score,
       hasDecimalScore,
-      table_open
+      table_open,
     );
   };
 
@@ -106,8 +106,7 @@
 
 <!-- Top Part of the page -->
 <div class="flex align-center">
-  <MidtermSwitcher bind:hasMid bind:selected {ChangeMidtermStatus}
-  ></MidtermSwitcher>
+  <MidtermSwitcher bind:selected {ChangeMidtermStatus}></MidtermSwitcher>
 </div>
 
 <div id="dynamic-div">
