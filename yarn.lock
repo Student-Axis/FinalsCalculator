@@ -637,10 +637,10 @@
     protobufjs "^7.2.5"
     yargs "^17.7.2"
 
-"@ibm/telemetry-js@^1.5.0":
-  version "1.11.0"
-  resolved "https://registry.yarnpkg.com/@ibm/telemetry-js/-/telemetry-js-1.11.0.tgz#3270e7b7ec8f30eb940e1d28448315ea9287062e"
-  integrity sha512-RO/9j+URJnSfseWg9ZkEX9p+a3Ousd33DBU7rOafoZB08RqdzxFVYJ2/iM50dkBuD0o7WX7GYt1sLbNgCoE+pA==
+"@ibm/telemetry-js@^1.10.2":
+  version "1.12.0"
+  resolved "https://registry.yarnpkg.com/@ibm/telemetry-js/-/telemetry-js-1.12.0.tgz#d935716e254c043f87e37aa4373ab57fd4a1786b"
+  integrity sha512-tNgmk2k8loNDTnPInlu7yMP9YOCr9UMwSnXN7SCEsGIV8xHfTawhXlDnp1PV0Lbv+2GoLQKSgkShlJeGPi4jTg==
 
 "@inquirer/external-editor@^1.0.0", "@inquirer/external-editor@^1.0.2":
   version "1.0.3"
@@ -1607,13 +1607,17 @@ canvg@4.0.3:
     stackblur-canvas "^2.0.0"
     svg-pathdata "^6.0.3"
 
-carbon-components-svelte@^0.101.0:
-  version "0.101.0"
-  resolved "https://registry.yarnpkg.com/carbon-components-svelte/-/carbon-components-svelte-0.101.0.tgz#f272a1daa75a58681a2a0195bbfb74cbddf0c111"
-  integrity sha512-K9Cptq/sYl2i58aXG6eS1w7gBcPtGWjYyS17Uvz+7c2qthJCWgivccji7Dwh3HDNQht9oy5qgVebhqVPs/spjg==
+carbon-components-svelte@^0.114.9:
+  version "0.114.10"
+  resolved "https://registry.yarnpkg.com/carbon-components-svelte/-/carbon-components-svelte-0.114.10.tgz#76b8e21cb6b6697dbcdab78ec4f604a538b5a7b9"
+  integrity sha512-1JJJlayn2Hd97IFt9+xycGM1ZOGMm7oDfIcA+hbap6tcFWgoEYfG8qogJpTfqb5uMlsaLoyzi04OjhkHQUzBYQ==
   dependencies:
-    "@ibm/telemetry-js" "^1.5.0"
-    flatpickr "4.6.9"
+    "@ibm/telemetry-js" "^1.10.2"
+
+carbon-icons-svelte@^13.18.2:
+  version "13.18.2"
+  resolved "https://registry.yarnpkg.com/carbon-icons-svelte/-/carbon-icons-svelte-13.18.2.tgz#54f39ae3edf08a8ff1761c9b49e519e8a4946a04"
+  integrity sha512-PrCD7TzKZNzGVBmUIy7tex/42tJ4mTRvqUpE5vpv3S1KL463dwiE6E3BnaBZVKaDMNLIp/NT4dIdAfnY7vTEGA==
 
 centra@^2.7.0:
   version "2.7.0"
@@ -2073,11 +2077,6 @@ firebase@^12.9.0:
     "@firebase/storage" "0.14.0"
     "@firebase/storage-compat" "0.4.0"
     "@firebase/util" "1.13.0"
-
-flatpickr@4.6.9:
-  version "4.6.9"
-  resolved "https://registry.yarnpkg.com/flatpickr/-/flatpickr-4.6.9.tgz#9a13383e8a6814bda5d232eae3fcdccb97dc1499"
-  integrity sha512-F0azNNi8foVWKSF+8X+ZJzz8r9sE1G4hl06RyceIaLvyltKvDl6vqk9Lm/6AUUCi5HWaIjiUbk7UpeE/fOXOpw==
 
 follow-redirects@^1.15.6:
   version "1.15.11"
@@ -3300,7 +3299,7 @@ svelte-hmr@^0.16.0:
   resolved "https://registry.yarnpkg.com/svelte-hmr/-/svelte-hmr-0.16.0.tgz#9f345b7d1c1662f1613747ed7e82507e376c1716"
   integrity sha512-Gyc7cOS3VJzLlfj7wKS0ZnzDVdv3Pn2IuVeJPk9m2skfhcu5bq3wtIZyQGggr7/Iim5rH5cncyQft/kRLupcnA==
 
-svelte-meta-tags@3.1.12:
+svelte-meta-tags@3.1.4:
   version "3.1.4"
   resolved "https://registry.yarnpkg.com/svelte-meta-tags/-/svelte-meta-tags-3.1.4.tgz#e1c98f80f5c21f5b86017522760d984248516e50"
   integrity sha512-TUIfhut0iVeTm7f5v/ZuU/tZ9XsNig9bNN8yK0t2x2WL9qw6AxAVRe9i5XddYJE0SuVwkoDCzjoSg5hXv7oWbQ==

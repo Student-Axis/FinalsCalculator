@@ -3,7 +3,7 @@
   import { _, translateJS } from "@/i18n/i18n";
   import { percentToString, percentToGrade } from "@/utils/numbers";
   import { CalculateFinalsScore } from "@/utils/calculate";
-  import { debounce } from 'lodash-es'; 
+  import { debounce } from "lodash-es";
 
   export let finals: [number, number, number, number, number] = [0, 0, 0, 0, 0];
   export let percent: number = 25;
@@ -27,7 +27,7 @@
         percent,
         projects,
         mid_score,
-        finals_score
+        finals_score,
       );
       finals_input_grade = percentToGrade(calculated);
 
@@ -66,10 +66,11 @@
 
       gradeList
         .filter(
-          (grade) => grade !== finals_input_grade.toString() || shouldTransition
+          (grade) =>
+            grade !== finals_input_grade.toString() || shouldTransition,
         )
         .forEach((grade) =>
-          document.querySelector(`.${grade}`)?.classList.remove("bordered")
+          document.querySelector(`.${grade}`)?.classList.remove("bordered"),
         );
     });
   };
@@ -79,11 +80,10 @@
 
 <div class="bx--data-table-container table">
   <div class="bx--data-table-header">
-    <div style="margin-right: 16px; ">
-      <h4 class="bx--data-table-header__title">기말고사 계산기</h4>
+    <div style="margin-right: 16px;">
       <p
         class="bx--data-table-header__description"
-        style="text-align: justify; margin-top: 5px;"
+        style="text-align: justify;"
       >
         중학교 성적 산출 시스템은 수행평가와 지필고사(중간, 기말)을 합산해서
         89.5점을 넘으면 A, 79.5점을 넘으면 B 등으로 계산한다. 다음은 최종적으로
@@ -120,7 +120,7 @@
   <NumberInput
     bind:value={finals_score}
     helperText={with_finals_grade}
-    label={$_("input_finals_holder")}
+    labelText={$_("input_finals_holder")}
     hideLabel
     warn={finals_invalid}
     warnText="0 ~ 100"

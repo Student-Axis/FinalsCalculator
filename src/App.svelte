@@ -3,6 +3,7 @@
   import { MetaTags } from "svelte-meta-tags";
   import { GoogleAnalytics } from "hyunseung-svelte-google-analytics";
   import { ContentSwitcher, Switch } from "carbon-components-svelte";
+  import Calculator from "carbon-icons-svelte/lib/Calculator.svelte";
 
   import Finals from "@/lib/Finals.svelte";
   import Grade from "@/lib/Grade.svelte";
@@ -49,16 +50,22 @@
 {#if isOnline}
   <main>
     <ContentSwitcher bind:selectedIndex size="xl">
-      <Switch text={$_("expected_finals_score")} />
-      <Switch text={$_("total_grade")} />
+      <Switch let:selected>
+        {#if selected}<Calculator />{/if}
+        {$_("expected_finals_score")}
+      </Switch>
+      <Switch let:selected>
+        {#if selected}<Calculator />{/if}
+        {$_("total_grade")}
+      </Switch>
     </ContentSwitcher>
 
     <br />
 
     {#if selectedIndex === 0}
-      <Finals></Finals>
-    {:else if selectedIndex === 1}
-      <Grade></Grade>
+      <Finals />
+    {:else}
+      <Grade />
     {/if}
   </main>
 {:else}

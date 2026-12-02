@@ -6,7 +6,7 @@
   export let ChangeMidtermStatus: () => void;
 </script>
 
-<Select on:change={ChangeMidtermStatus} bind:selected class="mb20">
+<Select on:change={ChangeMidtermStatus} bind:selected>
   <SelectItem value={$_("with_midterm")}></SelectItem>
   <SelectItem value={$_("no_midterm")}></SelectItem>
 </Select>

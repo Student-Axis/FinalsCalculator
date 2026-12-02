@@ -7,6 +7,8 @@
   import { percentToGrade } from "@/utils/numbers";
   import { Event } from "@/utils/analytics";
 
+  import { fly } from "svelte/transition";
+
   import MidtermSwitcher from "@/components/Input/MidtermSwitcher.svelte";
   import InputPercentage from "@/components/Input/Percentage.svelte";
   import InputProjects from "@/components/Input/Projects.svelte";
@@ -42,7 +44,7 @@
     percent,
     projects,
     mid_score,
-    finals_score
+    finals_score,
   );
 
   /* Functions */
@@ -86,7 +88,7 @@
 <MidtermSwitcher bind:hasMid bind:selected {ChangeMidtermStatus}
 ></MidtermSwitcher>
 
-<div id="dynamic-div">
+<div id="dynamic-div" class="mt10">
   <h1 class="mb25">{$_("title2")}</h1>
 </div>
 
@@ -94,7 +96,12 @@
 
 <InputPercentage bind:hasMid bind:percent {UpdateProjects}></InputPercentage>
 {#if hasMid}
-  <InputMidterm bind:mid_score></InputMidterm>
+  <div
+    in:fly={{ y: 20, duration: 350, opacity: 0 }}
+    out:fly={{ y: -10, duration: 200, opacity: 0 }}
+  >
+    <InputMidterm bind:mid_score></InputMidterm>
+  </div>
 {/if}
 <InputProjects bind:projects bind:percent bind:hasMid></InputProjects>
 <InputFinals bind:finals_score></InputFinals>
@@ -105,7 +112,7 @@
 <Modal
   bind:open={table_opened}
   modalHeading={$_("result")}
-  modalAriaLabel={$_("ALmodal")}
+  modalArialabelText={$_("ALmodal")}
   iconDescription="close modal"
   selectorPrimaryFocus=".bx--modal-content"
   passiveModal

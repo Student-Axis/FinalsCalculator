@@ -22,7 +22,7 @@
 
 <div class="mb20 flex" style="justify-content: center">
   <NumberInput
-    label={labelText}
+    {labelText}
     bind:value={percent}
     on:change={FieldChanged}
     size="xl"

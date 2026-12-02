@@ -6,6 +6,8 @@
   import { TableCalculation } from "@/utils/calculate";
   import { Event } from "@/utils/analytics";
 
+  import { fly } from "svelte/transition";
+
   import {
     Table,
     MidtermSwitcher,
@@ -109,14 +111,19 @@
   <MidtermSwitcher bind:selected {ChangeMidtermStatus}></MidtermSwitcher>
 </div>
 
-<div id="dynamic-div">
+<div id="dynamic-div" class="mt10">
   <h1 class="mb25">{$_("title")}</h1>
 </div>
 
 <!-- Inputs -->
 <Percentage bind:hasMid bind:percent {UpdateProjects}></Percentage>
 {#if hasMid}
-  <Midterm bind:mid_score></Midterm>
+  <div
+    in:fly={{ y: 20, duration: 350, opacity: 0 }}
+    out:fly={{ y: -10, duration: 200, opacity: 0 }}
+  >
+    <Midterm bind:mid_score />
+  </div>
 {/if}
 <Projects bind:projects bind:percent bind:hasMid></Projects>
 
@@ -126,7 +133,7 @@
 <Modal
   bind:open={table_opened}
   modalHeading={""}
-  modalAriaLabel={$_("ALmodal")}
+  modalArialabelText={$_("ALmodal")}
   iconDescription="close modal"
   selectorPrimaryFocus=".bx--modal-content"
   passiveModal

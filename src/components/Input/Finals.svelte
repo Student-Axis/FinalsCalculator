@@ -21,7 +21,7 @@
   <NumberInput
     bind:value={finals_score}
     on:change={FieldChanged}
-    label={invalid ? "0 ~ 100" : $_("finals_score")}
+    labelText={invalid ? "0 ~ 100" : $_("finals_score")}
     warn={invalid}
     size="xl"
     min={0}

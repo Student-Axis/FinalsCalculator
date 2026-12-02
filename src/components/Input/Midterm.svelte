@@ -22,7 +22,7 @@
   <NumberInput
     bind:value={mid_score}
     on:change={FieldChanged}
-    label={invalid ? "0 ~ 100" : $__("midterm _score")}
+    labelText={invalid ? "0 ~ 100" : $__("midterm _score")}
     warn={invalid}
     size="xl"
     min={0}

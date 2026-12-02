@@ -42,7 +42,7 @@
     {min}
     {max}
     warn={invalid}
-    label={invalid ? `${min} ~ ${max}` : $_("eval")}
+    labelText={invalid ? `${min} ~ ${max}` : $_("eval")}
     size="xl"
     translateWithId={(id) => $_(`ID${id}`)}
   ></NumberInput>
