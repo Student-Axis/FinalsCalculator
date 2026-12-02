@@ -12,8 +12,6 @@ color navigationDividerColor
 color navigationDividerColorDark
 color shortcut_background
 drawable ic_notification_icon
-drawable shortcut_0
-drawable shortcut_1
 drawable shortcut_legacy_background
 drawable splash
 integer splashScreenFadeOutDuration

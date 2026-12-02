@@ -20,8 +20,8 @@
     "path": "C:\\Users\\user\\Desktop\\code\\FinalsCalculator\\android\\android.keystore",
     "alias": "android"
   },
-  "appVersionName": "11",
-  "appVersionCode": 11,
+  "appVersionName": "13",
+  "appVersionCode": 13,
   "shortcuts": [],
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://finalscalcu.web.app/manifest/manifest-ko-KR.json",
@@ -45,5 +45,5 @@
   "displayOverride": [
     "window-controls-overlay"
   ],
-  "appVersion": "11"
+  "appVersion": "13"
 }

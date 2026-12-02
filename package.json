@@ -14,12 +14,12 @@
     "deploy": "yarn build && firebase deploy --only hosting"
   },
   "devDependencies": {
-    "@bubblewrap/cli": "^1.24.1",
+    "@bubblewrap/cli": "^1.25.0",
     "@sveltejs/vite-plugin-svelte": "^6.2.4",
     "@tsconfig/svelte": "^5.0.8",
     "jsdom": "^28.1.0",
     "npm-check-updates": "^19.4.1",
-    "svelte": "^5.53.0",
+    "svelte": "4.2.18",
     "svelte-check": "^4.4.2",
     "tslib": "^2.8.1",
     "vite": "^7.3.1"

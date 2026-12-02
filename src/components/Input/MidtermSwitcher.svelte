@@ -2,7 +2,6 @@
   import { Select, SelectItem } from "carbon-components-svelte";
   import { _ } from "@/i18n/i18n";
 
-  export let hasMid: boolean;
   export let selected: string;
   export let ChangeMidtermStatus: () => void;
 </script>
