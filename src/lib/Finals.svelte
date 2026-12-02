@@ -133,7 +133,7 @@
 <Modal
   bind:open={table_opened}
   modalHeading={""}
-  modalArialabelText={$_("ALmodal")}
+  aria-label={$_("ALmodal")}
   iconDescription="close modal"
   selectorPrimaryFocus=".bx--modal-content"
   passiveModal
