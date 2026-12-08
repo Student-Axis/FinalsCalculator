@@ -5,24 +5,38 @@
   "launcherName": "기말 계산기",
   "display": "standalone",
   "themeColor": "#FFFFFF",
-  "themeColorDark": "#000000",
-  "navigationColor": "#000000",
-  "navigationColorDark": "#000000",
-  "navigationDividerColor": "#000000",
-  "navigationDividerColorDark": "#000000",
+  "themeColorDark": "#FFFFFF",
+  "navigationColor": "#FFFFFF",
+  "navigationColorDark": "#FFFFFF",
+  "navigationDividerColor": "#FFFFFF",
+  "navigationDividerColorDark": "#FFFFFF",
   "backgroundColor": "#FFFFFF",
-  "enableNotifications": true,
+  "enableNotifications": false,
   "startUrl": "/?lang=ko-KR",
   "iconUrl": "https://finalscalcu.web.app/images/1024x1024.png",
   "maskableIconUrl": "https://finalscalcu.web.app/images/maskable_icon.png",
+  "monochromeIconUrl": "https://finalscalcu.web.app/images/monochrome.png",
   "splashScreenFadeOutDuration": 300,
   "signingKey": {
     "path": "C:\\Users\\user\\Desktop\\code\\FinalsCalculator\\android\\android.keystore",
     "alias": "android"
   },
-  "appVersionName": "13",
-  "appVersionCode": 13,
-  "shortcuts": [],
+  "appVersionName": "1.0.0",
+  "appVersionCode": 14,
+  "shortcuts": [
+    {
+      "name": "중간고사 있는 과목",
+      "shortName": "중간 있는 과목",
+      "url": "https://finalscalcu.web.app/?lang=ko-KR&midterm=true",
+      "chosenIconUrl": "https://finalscalcu.web.app/images/96x96.png"
+    },
+    {
+      "name": "중간 없는 과목",
+      "shortName": "중간고사 없는 과목",
+      "url": "https://finalscalcu.web.app/?lang=ko-KR&midterm=false",
+      "chosenIconUrl": "https://finalscalcu.web.app/images/96x96.png"
+    }
+  ],
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://finalscalcu.web.app/manifest/manifest-ko-KR.json",
   "fallbackType": "customtabs",
@@ -34,7 +48,7 @@
   "isChromeOSOnly": false,
   "isMetaQuest": false,
   "fullScopeUrl": "https://finalscalcu.web.app/",
-  "minSdkVersion": 21,
+  "minSdkVersion": 24,
   "orientation": "portrait",
   "fingerprints": [],
   "additionalTrustedOrigins": [],
@@ -42,8 +56,5 @@
   "protocolHandlers": [],
   "fileHandlers": [],
   "launchHandlerClientMode": "auto",
-  "displayOverride": [
-    "window-controls-overlay"
-  ],
-  "appVersion": "13"
+  "appVersion": "1.0.0"
 }
