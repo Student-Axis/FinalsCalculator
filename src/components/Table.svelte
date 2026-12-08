@@ -78,58 +78,53 @@
   const debouncedViewTransition = debounce(viewTransition, 300);
 </script>
 
-<div class="bx--data-table-container table">
-  <div class="bx--data-table-header">
-    <div style="margin-right: 16px;">
-      <p
-        class="bx--data-table-header__description"
-        style="text-align: justify;"
-      >
-        중학교 성적 산출 시스템은 수행평가와 지필고사(중간, 기말)을 합산해서
-        89.5점을 넘으면 A, 79.5점을 넘으면 B 등으로 계산한다. 다음은 최종적으로
-        A, B, C, D, E를 받기 위해 기말고사에서 필요한 점수이다.
-      </p>
-    </div>
+<div class="bx--data-table-header">
+  <div style="margin-right: 16px;">
+    <p class="bx--data-table-header__description" style="text-align: justify;">
+      중학교 성적 산출 시스템은 수행평가와 지필고사(중간, 기말)을 합산해서
+      89.5점을 넘으면 A, 79.5점을 넘으면 B 등으로 계산한다. 다음은 최종적으로 A,
+      B, C, D, E를 받기 위해 기말고사에서 필요한 점수이다.
+    </p>
   </div>
-  <table class="bx--data-table">
-    <thead>
-      <tr>
-        <th scope="col" data-header="grade" class="grade-row">
-          <div class="bx--table-header-label">{$_("grade")}</div>
-        </th>
-        <th scope="col" data-header="lowest">
-          <div class="bx--table-header-label">{$_("lowest")}</div>
-        </th>
-      </tr>
-    </thead>
-
-    <tbody aria-live="polite">
-      {#each ["A", "B", "C", "D"] as grade, index}
-        <tr class={grade}>
-          <td>{grade}</td>
-          <td>{rows[index].lowest}</td>
-        </tr>
-      {/each}
-      <tr class="E">
-        <td>E</td>
-        <td>{$_("secured")}</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <NumberInput
-    bind:value={finals_score}
-    helperText={with_finals_grade}
-    labelText={$_("input_finals_holder")}
-    hideLabel
-    warn={finals_invalid}
-    warnText="0 ~ 100"
-    translateWithId={(id) => $_(`ID${id}`)}
-    size="xl"
-    allowEmpty
-    on:keyup={viewTransition}
-    on:change={debouncedViewTransition}
-    class="finals-input"
-    placeholder={$_("input_finals_holder")}
-  />
 </div>
+<table class="bx--data-table">
+  <thead>
+    <tr>
+      <th scope="col" data-header="grade" class="grade-row">
+        <div class="bx--table-header-label">{$_("grade")}</div>
+      </th>
+      <th scope="col" data-header="lowest">
+        <div class="bx--table-header-label">{$_("lowest")}</div>
+      </th>
+    </tr>
+  </thead>
+
+  <tbody aria-live="polite">
+    {#each ["A", "B", "C", "D"] as grade, index}
+      <tr class={grade}>
+        <td>{grade}</td>
+        <td>{rows[index].lowest}</td>
+      </tr>
+    {/each}
+    <tr class="E">
+      <td>E</td>
+      <td>{$_("secured")}</td>
+    </tr>
+  </tbody>
+</table>
+
+<NumberInput
+  bind:value={finals_score}
+  helperText={with_finals_grade}
+  labelText={$_("input_finals_holder")}
+  hideLabel
+  warn={finals_invalid}
+  warnText="0 ~ 100"
+  translateWithId={(id) => $_(`ID${id}`)}
+  size="xl"
+  allowEmpty
+  on:keyup={viewTransition}
+  on:change={debouncedViewTransition}
+  class="finals-input"
+  placeholder={$_("input_finals_holder")}
+/>
