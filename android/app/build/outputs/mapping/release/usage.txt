@@ -7921,6 +7921,7 @@ androidx.viewpager.widget.ViewPager$SavedState
 androidx.viewpager.widget.ViewPager$SimpleOnPageChangeListener
 androidx.viewpager.widget.ViewPager$ViewPositionComparator
 androidx.viewpager.widget.ViewPager
+app.web.finalscalcu.twa.R$array
 app.web.finalscalcu.twa.R$bool
 app.web.finalscalcu.twa.R$color
 app.web.finalscalcu.twa.R$drawable

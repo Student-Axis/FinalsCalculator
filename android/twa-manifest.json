@@ -21,8 +21,8 @@
     "path": "C:\\Users\\user\\Desktop\\code\\FinalsCalculator\\android\\android.keystore",
     "alias": "android"
   },
-  "appVersionName": "1.0.0",
-  "appVersionCode": 14,
+  "appVersionName": "1.0.1",
+  "appVersionCode": 15,
   "shortcuts": [
     {
       "name": "중간고사 있는 과목",
@@ -56,6 +56,8 @@
   "protocolHandlers": [],
   "fileHandlers": [],
   "launchHandlerClientMode": "auto",
-  "displayOverride": [],
-  "appVersion": "1.0.0"
+  "displayOverride": [
+    "window-controls-overlay"
+  ],
+  "appVersion": "1.0.1"
 }

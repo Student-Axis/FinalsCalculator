@@ -23,8 +23,8 @@
 23-->
 24<manifest xmlns:android="http://schemas.android.com/apk/res/android"
 25    package="app.web.finalscalcu.twa"
-26    android:versionCode="14"
-27    android:versionName="1.0.0" >
+26    android:versionCode="15"
+27    android:versionName="1.0.1" >
 28
 29    <uses-sdk
 30        android:minSdkVersion="24"
@@ -35,16 +35,16 @@
 34        <intent>
 34-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:23:9-29:18
 35            <action android:name="android.intent.action.VIEW" />
-35-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:150:17-68
-35-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:150:25-66
+35-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:154:17-68
+35-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:154:25-66
 36
 37            <category android:name="android.intent.category.BROWSABLE" />
-37-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:152:17-77
-37-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:152:27-75
+37-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:156:17-77
+37-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:156:27-75
 38
 39            <data android:scheme="https" />
-39-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:153:17-156:19
-39-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:153:23-45
+39-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:157:17-160:19
+39-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:157:23-45
 40        </intent>
 41    </queries>
 42
@@ -60,7 +60,7 @@
 47-->[androidx.core:core:1.17.0] C:\Users\user\.gradle\caches\8.11.1\transforms\1cdcdc1afd1ba58bdf96faeeac79f5ae\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
 48
 49    <application
-49-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:33:5-195:19
+49-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:33:5-199:19
 50        android:name="app.web.finalscalcu.twa.Application"
 50-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:34:9-35
 51        android:allowBackup="true"
@@ -126,7 +126,7 @@
 82            </intent-filter>
 83        </activity>
 84        <activity
-84-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:77:9-162:20
+84-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:77:9-166:20
 85            android:name="app.web.finalscalcu.twa.LauncherActivity"
 85-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:77:19-50
 86            android:alwaysRetainTaskState="true"
@@ -225,182 +225,188 @@
 132-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:135:24-92
 133                android:value="@string/orientation" />
 133-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:136:17-52
-134
-135            <intent-filter>
-135-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:144:13-147:29
-136                <action android:name="android.intent.action.MAIN" />
-136-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:145:17-69
-136-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:145:25-66
+134            <meta-data
+134-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:141:17-143:66
+135                android:name="android.support.customtabs.trusted.DISPLAY_OVERRIDE"
+135-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:142:21-87
+136                android:resource="@array/display_override" />
+136-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:143:21-63
 137
-138                <category android:name="android.intent.category.LAUNCHER" />
-138-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:146:17-77
-138-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:146:27-74
-139            </intent-filter>
-140            <intent-filter android:autoVerify="true" >
-140-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:149:13-157:29
-140-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:149:28-53
-141                <action android:name="android.intent.action.VIEW" />
-141-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:150:17-68
-141-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:150:25-66
-142
-143                <category android:name="android.intent.category.DEFAULT" />
-143-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:72:21-80
-143-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:72:31-77
-144                <category android:name="android.intent.category.BROWSABLE" />
-144-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:152:17-77
-144-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:152:27-75
+138            <intent-filter>
+138-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:148:13-151:29
+139                <action android:name="android.intent.action.MAIN" />
+139-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:149:17-69
+139-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:149:25-66
+140
+141                <category android:name="android.intent.category.LAUNCHER" />
+141-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:150:17-77
+141-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:150:27-74
+142            </intent-filter>
+143            <intent-filter android:autoVerify="true" >
+143-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:153:13-161:29
+143-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:153:28-53
+144                <action android:name="android.intent.action.VIEW" />
+144-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:154:17-68
+144-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:154:25-66
 145
-146                <data
-146-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:153:17-156:19
-147                    android:host="@string/hostName"
-147-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:154:21-52
-148                    android:scheme="https" />
-148-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:153:23-45
-149            </intent-filter>
-150        </activity>
-151        <activity android:name="com.google.androidbrowserhelper.trusted.FocusActivity" />
-151-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:164:9-90
-151-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:164:19-87
-152        <activity
-152-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:166:9-167:62
-153            android:name="com.google.androidbrowserhelper.trusted.WebViewFallbackActivity"
-153-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:166:19-97
-154            android:configChanges="orientation|screenSize" />
-154-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:167:13-59
-155
-156        <provider
-156-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:169:9-177:20
-157            android:name="androidx.core.content.FileProvider"
-157-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:170:13-62
-158            android:authorities="@string/providerAuthority"
-158-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:171:13-60
-159            android:exported="false"
-159-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:173:13-37
-160            android:grantUriPermissions="true" >
-160-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:172:13-47
-161            <meta-data
-161-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:174:13-176:53
-162                android:name="android.support.FILE_PROVIDER_PATHS"
-162-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:175:17-67
-163                android:resource="@xml/filepaths" />
-163-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:176:17-50
-164        </provider>
-165
-166        <service
-166-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:179:9-190:19
-167            android:name="app.web.finalscalcu.twa.DelegationService"
-167-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:180:13-46
-168            android:enabled="@bool/enableNotification"
-168-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:181:13-55
-169            android:exported="@bool/enableNotification" >
-169-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:182:13-56
-170            <intent-filter>
-170-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:186:13-189:29
-171                <action android:name="android.support.customtabs.trusted.TRUSTED_WEB_ACTIVITY_SERVICE" />
-171-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:187:17-105
-171-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:187:25-103
-172
-173                <category android:name="android.intent.category.DEFAULT" />
-173-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:72:21-80
-173-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:72:31-77
-174            </intent-filter>
-175        </service>
-176
-177        <!--
-178            ShortcutTrampolineActivity handles static shortcuts defined in shortcuts.xml.
-179            Android's ShortcutService automatically attaches FLAG_ACTIVITY_NEW_TASK and
-180            FLAG_ACTIVITY_CLEAR_TASK to the first intent of every static shortcut.
-181            android:taskAffinity="" is required to prevent ActivityManager from clearing an
-182            existing, running TWA task that shares the app's default package task affinity.
-183            android:excludeFromRecents="true" ensures that this transient, affinity-less
-184            task never surfaces in the user's Recent Apps list.
-185        -->
-186        <activity
-186-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:43:9-48:62
-187            android:name="com.google.androidbrowserhelper.trusted.ShortcutTrampolineActivity"
-187-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:44:13-94
-188            android:excludeFromRecents="true"
-188-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:45:13-46
-189            android:exported="true"
-189-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:46:13-36
-190            android:taskAffinity=""
-190-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:47:13-36
-191            android:theme="@android:style/Theme.NoDisplay" />
-191-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:48:13-59
-192        <activity
-192-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:49:9-52:65
-193            android:name="com.google.androidbrowserhelper.trusted.ColdShortcutActivity"
-193-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:50:13-88
-194            android:exported="false"
-194-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:51:13-37
-195            android:theme="@style/Theme.ColdShortcutActivity" />
-195-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:52:13-62
-196
-197        <provider
-197-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
-198            android:name="androidx.startup.InitializationProvider"
-198-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
-199            android:authorities="app.web.finalscalcu.twa.androidx-startup"
-199-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
-200            android:exported="false" >
-200-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
-201            <meta-data
-201-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
-202                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-202-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
-203                android:value="androidx.startup" />
-203-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+146                <category android:name="android.intent.category.DEFAULT" />
+146-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:72:21-80
+146-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:72:31-77
+147                <category android:name="android.intent.category.BROWSABLE" />
+147-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:156:17-77
+147-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:156:27-75
+148
+149                <data
+149-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:157:17-160:19
+150                    android:host="@string/hostName"
+150-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:158:21-52
+151                    android:scheme="https" />
+151-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:157:23-45
+152            </intent-filter>
+153        </activity>
+154        <activity android:name="com.google.androidbrowserhelper.trusted.FocusActivity" />
+154-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:168:9-90
+154-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:168:19-87
+155        <activity
+155-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:170:9-171:62
+156            android:name="com.google.androidbrowserhelper.trusted.WebViewFallbackActivity"
+156-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:170:19-97
+157            android:configChanges="orientation|screenSize" />
+157-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:171:13-59
+158
+159        <provider
+159-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:173:9-181:20
+160            android:name="androidx.core.content.FileProvider"
+160-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:174:13-62
+161            android:authorities="@string/providerAuthority"
+161-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:175:13-60
+162            android:exported="false"
+162-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:177:13-37
+163            android:grantUriPermissions="true" >
+163-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:176:13-47
+164            <meta-data
+164-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:178:13-180:53
+165                android:name="android.support.FILE_PROVIDER_PATHS"
+165-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:179:17-67
+166                android:resource="@xml/filepaths" />
+166-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:180:17-50
+167        </provider>
+168
+169        <service
+169-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:183:9-194:19
+170            android:name="app.web.finalscalcu.twa.DelegationService"
+170-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:184:13-46
+171            android:enabled="@bool/enableNotification"
+171-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:185:13-55
+172            android:exported="@bool/enableNotification" >
+172-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:186:13-56
+173            <intent-filter>
+173-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:190:13-193:29
+174                <action android:name="android.support.customtabs.trusted.TRUSTED_WEB_ACTIVITY_SERVICE" />
+174-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:191:17-105
+174-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:191:25-103
+175
+176                <category android:name="android.intent.category.DEFAULT" />
+176-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:72:21-80
+176-->C:\Users\user\Desktop\code\FinalsCalculator\android\app\src\main\AndroidManifest.xml:72:31-77
+177            </intent-filter>
+178        </service>
+179
+180        <!--
+181            ShortcutTrampolineActivity handles static shortcuts defined in shortcuts.xml.
+182            Android's ShortcutService automatically attaches FLAG_ACTIVITY_NEW_TASK and
+183            FLAG_ACTIVITY_CLEAR_TASK to the first intent of every static shortcut.
+184            android:taskAffinity="" is required to prevent ActivityManager from clearing an
+185            existing, running TWA task that shares the app's default package task affinity.
+186            android:excludeFromRecents="true" ensures that this transient, affinity-less
+187            task never surfaces in the user's Recent Apps list.
+188        -->
+189        <activity
+189-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:43:9-48:62
+190            android:name="com.google.androidbrowserhelper.trusted.ShortcutTrampolineActivity"
+190-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:44:13-94
+191            android:excludeFromRecents="true"
+191-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:45:13-46
+192            android:exported="true"
+192-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:46:13-36
+193            android:taskAffinity=""
+193-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:47:13-36
+194            android:theme="@android:style/Theme.NoDisplay" />
+194-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:48:13-59
+195        <activity
+195-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:49:9-52:65
+196            android:name="com.google.androidbrowserhelper.trusted.ColdShortcutActivity"
+196-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:50:13-88
+197            android:exported="false"
+197-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:51:13-37
+198            android:theme="@style/Theme.ColdShortcutActivity" />
+198-->[com.google.androidbrowserhelper:androidbrowserhelper:2.8.0] C:\Users\user\.gradle\caches\8.11.1\transforms\0222f8f8d84cee295fe735a07ad6c670\transformed\androidbrowserhelper-2.8.0\AndroidManifest.xml:52:13-62
+199
+200        <provider
+200-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+201            android:name="androidx.startup.InitializationProvider"
+201-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+202            android:authorities="app.web.finalscalcu.twa.androidx-startup"
+202-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+203            android:exported="false" >
+203-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
 204            <meta-data
-204-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\user\.gradle\caches\8.11.1\transforms\4bc52031417e9743197e36b704fe409f\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
-205                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-205-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\user\.gradle\caches\8.11.1\transforms\4bc52031417e9743197e36b704fe409f\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+204-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+205                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+205-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
 206                android:value="androidx.startup" />
-206-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\user\.gradle\caches\8.11.1\transforms\4bc52031417e9743197e36b704fe409f\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+206-->[androidx.emoji2:emoji2:1.3.0] C:\Users\user\.gradle\caches\8.11.1\transforms\5cb7738f5242d8c4e38c8ffa2b265b31\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
 207            <meta-data
-207-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
-208                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-208-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+207-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\user\.gradle\caches\8.11.1\transforms\4bc52031417e9743197e36b704fe409f\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+208                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+208-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\user\.gradle\caches\8.11.1\transforms\4bc52031417e9743197e36b704fe409f\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
 209                android:value="androidx.startup" />
-209-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
-210        </provider>
-211
-212        <receiver
-212-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
-213            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-213-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
-214            android:directBootAware="false"
-214-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
-215            android:enabled="true"
-215-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
-216            android:exported="true"
-216-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
-217            android:permission="android.permission.DUMP" >
-217-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
-218            <intent-filter>
-218-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
-219                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-219-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
-219-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
-220            </intent-filter>
+209-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\user\.gradle\caches\8.11.1\transforms\4bc52031417e9743197e36b704fe409f\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+210            <meta-data
+210-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+211                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+211-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+212                android:value="androidx.startup" />
+212-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+213        </provider>
+214
+215        <receiver
+215-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+216            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+216-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+217            android:directBootAware="false"
+217-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+218            android:enabled="true"
+218-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+219            android:exported="true"
+219-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+220            android:permission="android.permission.DUMP" >
+220-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
 221            <intent-filter>
-221-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
-222                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-222-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
-222-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+221-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+222                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+222-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+222-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
 223            </intent-filter>
 224            <intent-filter>
-224-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
-225                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-225-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
-225-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+224-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+225                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+225-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+225-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
 226            </intent-filter>
 227            <intent-filter>
-227-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
-228                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-228-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
-228-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+227-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+228                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+228-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+228-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
 229            </intent-filter>
-230        </receiver>
-231    </application>
-232
-233</manifest>
+230            <intent-filter>
+230-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+231                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+231-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+231-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\user\.gradle\caches\8.11.1\transforms\bb4a0d32d1b17a1dcea0cf71d2bde5e0\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+232            </intent-filter>
+233        </receiver>
+234    </application>
+235
+236</manifest>

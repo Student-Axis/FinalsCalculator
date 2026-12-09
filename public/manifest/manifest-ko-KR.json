@@ -168,5 +168,7 @@
       "form_factor": "narrow",
       "label": "Phone Screen"
     }
-  ]
+  ],
+
+  "displayOverride": ["window-controls-overlay"]
 }
