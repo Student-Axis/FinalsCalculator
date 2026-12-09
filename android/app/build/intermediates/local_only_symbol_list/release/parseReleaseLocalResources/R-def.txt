@@ -1,6 +1,5 @@
 R_DEF: Internal format may change without notice
 local
-array display_override
 bool enableNotification
 bool enableSiteSettingsShortcut
 color backgroundColor
@@ -11,7 +10,8 @@ color navigationColorDark
 color navigationDividerColor
 color navigationDividerColorDark
 color shortcut_background
-drawable ic_notification_icon
+drawable shortcut_0
+drawable shortcut_1
 drawable shortcut_legacy_background
 drawable splash
 integer splashScreenFadeOutDuration
@@ -29,6 +29,10 @@ string launchUrl
 string launcherName
 string orientation
 string providerAuthority
+string shortcut_name_0
+string shortcut_name_1
+string shortcut_short_name_0
+string shortcut_short_name_1
 string webManifestUrl
 xml filepaths
 xml shortcuts

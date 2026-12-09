@@ -56,5 +56,6 @@
   "protocolHandlers": [],
   "fileHandlers": [],
   "launchHandlerClientMode": "auto",
+  "displayOverride": [],
   "appVersion": "1.0.0"
 }

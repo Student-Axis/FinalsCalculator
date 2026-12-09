@@ -1,21 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string-array name="display_override">
-    
-      
-        <item>window-controls-overlay</item>
-      
-    
-    </string-array>
-    <bool name="enableNotification">true</bool>
+    <bool name="enableNotification">false</bool>
     <bool name="enableSiteSettingsShortcut">true</bool>
     <color name="backgroundColor">#FFFFFF</color>
     <color name="colorPrimary">#FFFFFF</color>
-    <color name="colorPrimaryDark">#000000</color>
-    <color name="navigationColor">#000000</color>
-    <color name="navigationColorDark">#000000</color>
-    <color name="navigationDividerColor">#000000</color>
-    <color name="navigationDividerColorDark">#000000</color>
+    <color name="colorPrimaryDark">#FFFFFF</color>
+    <color name="navigationColor">#FFFFFF</color>
+    <color name="navigationColorDark">#FFFFFF</color>
+    <color name="navigationDividerColor">#FFFFFF</color>
+    <color name="navigationDividerColorDark">#FFFFFF</color>
     <color name="shortcut_background">#F5F5F5</color>
     <integer name="splashScreenFadeOutDuration">300</integer>
     <string name="appName" translatable="false">기말고사 계산기</string>
@@ -38,5 +31,9 @@
     <string name="launcherName" translatable="false">기말 계산기</string>
     <string name="orientation" translatable="false">portrait</string>
     <string name="providerAuthority" translatable="false">app.web.finalscalcu.twa.fileprovider</string>
+    <string name="shortcut_name_0" translatable="false">중간고사 있는 과목</string>
+    <string name="shortcut_name_1" translatable="false">중간 없는 과목</string>
+    <string name="shortcut_short_name_0" translatable="false">중간 있는 과목</string>
+    <string name="shortcut_short_name_1" translatable="false">중간고사 없는 과목</string>
     <string name="webManifestUrl" translatable="false">https://finalscalcu.web.app/manifest/manifest-ko-KR.json</string>
 </resources>
