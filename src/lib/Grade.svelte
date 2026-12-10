@@ -111,7 +111,6 @@
 <!-- Table Modal -->
 <Modal
   bind:open={table_opened}
-  modalHeading={$_("result")}
   aria-label={$_("ALmodal")}
   iconDescription="close modal"
   selectorPrimaryFocus=".bx--modal-content"
