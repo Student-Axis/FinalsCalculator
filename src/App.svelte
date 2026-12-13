@@ -1,3 +1,4 @@
+
 <script lang="ts">
   import { onMount } from "svelte";
   import { MetaTags } from "svelte-meta-tags";
@@ -23,18 +24,64 @@
   let isOnline = true;
   let selectedIndex = 0;
   let showSurveyDialog = false;
+  let hasInitialized = false;
+  let hideContentSwitcher = false;
+  let isIOS = false;
+
+  const surveyUrl =
+    "https://docs.google.com/forms/d/e/1FAIpQLScyPxWvHMSzdzQKNxK_LYK14VpKh2WWD0bOjIN_ZRXzdsy-3A/viewform?usp=sharing";
 
   onMount(() => {
     document.documentElement.lang = currentLocale;
 
-    window.addEventListener("offline", () => (isOnline = false));
-    window.addEventListener("online", () => (isOnline = true));
+    const handleOffline = () => {
+      isOnline = false;
+    };
 
-    showSurveyDialog = !localStorage.getItem("survey-dismissed");
+    const handleOnline = () => {
+      isOnline = true;
+    };
+
+    window.addEventListener("offline", handleOffline);
+    window.addEventListener("online", handleOnline);
+
+    // Detect iOS devices, including iPads running desktop-mode Safari
+    isIOS =
+      /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+    const params = new URLSearchParams(window.location.search);
+    const tab = params.get("tab");
+
+    // A valid tab parameter hides the ContentSwitcher
+    hideContentSwitcher = tab === "finals" || tab === "grade";
+
+    // Initialize selected tab
+    selectedIndex = tab === "grade" ? 1 : 0;
+
+    // Initialize survey dialog (hidden on iOS)
+    showSurveyDialog =
+      !isIOS && !localStorage.getItem("survey-dismissed");
+
+    hasInitialized = true;
+
+    return () => {
+      window.removeEventListener("offline", handleOffline);
+      window.removeEventListener("online", handleOnline);
+    };
   });
 
-  const surveyUrl =
-    "https://docs.google.com/forms/d/e/1FAIpQLScyPxWvHMSzdzQKNxK_LYK14VpKh2WWD0bOjIN_ZRXzdsy-3A/viewform?usp=sharing";
+  // Update URL when switching tabs manually
+  $: if (hasInitialized && !hideContentSwitcher) {
+    const url = new URL(window.location.href);
+
+    url.searchParams.set(
+      "tab",
+      selectedIndex === 1 ? "grade" : "finals"
+    );
+
+    window.history.replaceState({}, "", url);
+  }
 
   function dismissSurvey() {
     showSurveyDialog = false;
@@ -47,6 +94,7 @@
 </script>
 
 <GoogleAnalytics {properties} {configurations}></GoogleAnalytics>
+
 <MetaTags
   title={$_("title")}
   description={$_("description")}
@@ -63,12 +111,14 @@
 
 {#if isOnline}
   <main>
-    <ContentSwitcher bind:selectedIndex size="xl">
-      <Switch text={$_("expected_finals_score")} />
-      <Switch text={$_("total_grade")} />
-    </ContentSwitcher>
+    {#if !hideContentSwitcher}
+      <ContentSwitcher bind:selectedIndex size="xl">
+        <Switch text={$_("expected_finals_score")} />
+        <Switch text={$_("total_grade")} />
+      </ContentSwitcher>
 
-    <br />
+      <br />
+    {/if}
 
     {#if selectedIndex === 0}
       <Finals></Finals>
@@ -80,10 +130,12 @@
   <h1>{$_("offline")}</h1>
 {/if}
 
-{#if showSurveyDialog}
+{#if showSurveyDialog && !isIOS}
   <div class="dialog-overlay">
     <div class="survey-dialog">
-      <button class="close-btn" on:click={dismissSurvey}> &times; </button>
+      <button class="close-btn" on:click={dismissSurvey}>
+        &times;
+      </button>
 
       <div class="survey-icon">📊</div>
 
@@ -190,8 +242,12 @@
   }
 
   @keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
   }
 
   @keyframes slideUp {

@@ -1,0 +1,51 @@
+{
+  "ios": {
+    "appleTeamId": "",
+    "bundleIdentifier": "com.finalscalcu.app",
+    "buildNumber": "1",
+    "version": "1.0.1",
+    "deploymentTarget": "15.1",
+    "icon": {
+      "light": "./assets/images/1024x1024.png"
+    },
+    "backgroundColor": "#FFFFFF",
+    "scheme": "finalscalcu",
+    "userInterfaceStyle": "light",
+    "supportsTablet": true,
+    "isTabletOnly": false,
+    "requireFullScreen": false,
+    "appStoreUrl": "",
+    "config": {
+      "usesNonExemptEncryption": false
+    },
+    "usesIcloudStorage": false,
+    "usesAppleSignIn": false,
+    "usesBroadcastPushNotifications": false,
+    "accessesContactNotes": false,
+    "associatedDomains": [],
+    "infoPlist": {},
+    "entitlements": {},
+    "privacyManifests": {
+      "NSPrivacyAccessedAPITypes": [],
+      "NSPrivacyTracking": false,
+      "NSPrivacyTrackingDomains": [],
+      "NSPrivacyCollectedDataTypes": []
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  },
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "0d3fcbe5-9708-4a24-8ee0-0e7868adaf9f"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.hyunseunglee.ios",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    }
+  }
+}
