@@ -56,8 +56,6 @@
   "protocolHandlers": [],
   "fileHandlers": [],
   "launchHandlerClientMode": "auto",
-  "displayOverride": [
-    "window-controls-overlay"
-  ],
+  "displayOverride": ["window-controls-overlay", "standalone", "browser"],
   "appVersion": "1.0.1"
 }
