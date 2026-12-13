@@ -1,9 +1,9 @@
+
 <script lang="ts">
   import { NumberInput } from "carbon-components-svelte";
   import { _, translateJS } from "@/i18n/i18n";
   import { percentToString, percentToGrade } from "@/utils/numbers";
   import { CalculateFinalsScore } from "@/utils/calculate";
-  import { debounce } from "lodash-es";
 
   export let finals: [number, number, number, number, number] = [0, 0, 0, 0, 0];
   export let percent: number = 25;
@@ -17,11 +17,12 @@
   let finals_invalid = false;
   let with_finals_grade = translateJS("input_finals_helper");
 
+  let debounceTimer: ReturnType<typeof setTimeout>;
+
   const gradeList = ["A", "B", "C", "D", "E"];
 
   $: {
     if (finals_score || finals_score === 0) {
-      // Calculate finals score if it is not null
       const calculated = CalculateFinalsScore(
         hasMid,
         percent,
@@ -29,24 +30,20 @@
         mid_score,
         finals_score,
       );
+
       finals_input_grade = percentToGrade(calculated);
 
-      // Display finals score in helper text format
       with_finals_grade = `${
         Math.round(calculated * 100) / 100
       } (${finals_input_grade})`;
     } else {
-      // Input is empty
       with_finals_grade = translateJS("input_finals_helper");
     }
   }
 
-  // Score must be between 0 and 100
   $: finals_invalid = finals_score > 100 || finals_score < 0;
 
   $: rows = finals.map((grade, index) => {
-    // Index 0 is A, 1 is B, 2 is C, 3 is D, 4 is E
-    // A: 65, B: 66, C: 67, D: 68, E: 69
     const LetterGrade = String.fromCharCode(65 + index);
 
     return {
@@ -75,7 +72,13 @@
     });
   };
 
-  const debouncedViewTransition = debounce(viewTransition, 300);
+  const debouncedViewTransition = () => {
+    clearTimeout(debounceTimer);
+
+    debounceTimer = setTimeout(() => {
+      viewTransition();
+    }, 300);
+  };
 </script>
 
 <div class="bx--data-table-container table">
